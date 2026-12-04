@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <script type="module" src="js/getLatestBlockNumber.js"></script>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <link rel="stylesheet" href="../../../css/pico.min.css">
+  <title>Solana Kit SDK with REST API: Latest Block Number</title>
+</head>
+<body class="pico-background-pumpkin-30">
+<hgroup>
+  <header class="container-fluid pico-background-pumpkin-50">
+    <nav>
+      <ul>
+        <li><img src="../../../img/solana-logo.svg" alt="Solana Logo" width="100" /></li>
+      </ul>
+      <ul>
+        <li><a href="http://127.0.0.1:3000/v1/solkit/block-number" target="_blank">Source:
+          http://127.0.0.1:3000/v1/solkit/block-number</a></li>
+      </ul>
+    </nav>
+    <hr />
+  </header>
+</hgroup>
+<main class="container">
+  <h4>Solana Kit SDK with REST API Thin Client: Latest Block Number</h4>
+  <p>Nest.js REST API with RxJS Observables with Vanilla.js Client</p>
+
+  <div class="grid">
+    <div>
+      <article>
+        <strong>REST API Response - Latest Block Number</strong>
+        <p>
+          <ins id="connection-status"></ins>
+        </p>
+        <article id="messages"></article>
+      </article>
+      <button id="get-block-number-button"
+              title="Get latest block number">
+        Get Latest Block Number
+      </button>
+    </div>
+    <div></div>
+  </div>
+</main>
+<footer class="container-fluid">
+  <hr />
+  <article>REST API Thin Client Demo</article>
+</footer>
+</body>
+</html>

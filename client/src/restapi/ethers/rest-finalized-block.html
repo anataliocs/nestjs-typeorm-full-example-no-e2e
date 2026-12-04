@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <script type="module" src="js/getFinalizedBlock.js"></script>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <link rel="stylesheet" href="../../../css/pico.min.css">
+  <title>Ethers.js SDK with Rest API: Latest Finalized Block</title>
+</head>
+<body class="pico-background-pumpkin-30">
+<hgroup>
+  <header class="container-fluid pico-background-pumpkin-50">
+    <nav>
+      <ul>
+        <li><img src="../../../img/eth-diamond.svg" alt="Solana Logo" width="40" /></li>
+        <li>Ethereum</li>
+      </ul>
+      <ul>
+        <li><a href="http://127.0.0.1:3000/v1/ethers/finalized-block" target="_blank">Source:
+          http://127.0.0.1:3000/v1/ethers/finalized-block</a></li>
+      </ul>
+    </nav>
+    <hr />
+  </header>
+</hgroup>
+<main class="container">
+  <h4>Ethers.js SDK with REST API Thin Client: Latest Finalized Block</h4>
+  <p>Nest.js REST API with RxJS Observables with Vanilla.js Client</p>
+
+  <div class="grid">
+    <div>
+      <article>
+        <strong>REST API Response - Latest Finalized Block</strong>
+        <p>
+          <ins id="connection-status"></ins>
+        </p>
+        <article id="messages"></article>
+      </article>
+      <button id="get-finalized-block-button"
+              title="Get latest finalized block">
+        Get Finalized Block
+      </button>
+    </div>
+    <div></div>
+  </div>
+</main>
+<footer class="container-fluid">
+  <hr />
+  <article>REST API Thin Client Demo</article>
+</footer>
+</body>
+</html>

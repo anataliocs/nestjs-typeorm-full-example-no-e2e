@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <script type="module" src="js/sseFinalizedBlock.js"></script>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <link rel="stylesheet" href="../../../css/pico.min.css">
+  <title>Ethers.js SDK with SSE: Finalized Blocks</title>
+</head>
+<body class="pico-background-pumpkin-30">
+<hgroup>
+  <header class="container-fluid pico-background-pumpkin-50">
+    <nav>
+      <ul>
+        <li><img src="../../../img/eth-diamond.svg" alt="Solana Logo" width="40" /></li>
+        <li>Ethereum</li>
+      </ul>
+      <ul>
+        <li><a href="http://127.0.0.1:3000/ethers/sse/finalized-blocks/" target="_blank">Event Source:
+          http://127.0.0.1:3000/ethers/sse/finalized-blocks/</a></li>
+      </ul>
+    </nav>
+    <hr />
+  </header>
+</hgroup>
+<main class="container">
+  <h4>Ethers.js SDK with SSE: Finalized Blocks</h4>
+  <p>Nest.js Server Sent Events with RxJS Observables with EventSource Client</p>
+
+  <div class="grid">
+    <div>
+      <article>
+        <strong>Emitted Events - Finalized Blocks</strong>
+        <p>
+          <ins id="connection-status"></ins>
+        </p>
+        <progress id="progress-bar"></progress>
+        <article id="messages"></article>
+      </article>
+      <button id="close-connection-button">Close Stream</button>
+    </div>
+    <div></div>
+  </div>
+</main>
+<footer class="container-fluid">
+  <hr />
+  <article>Server Sent Events Demo</article>
+</footer>
+</body>
+</html>

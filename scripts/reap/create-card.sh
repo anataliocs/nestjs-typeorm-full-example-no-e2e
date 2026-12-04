@@ -1,0 +1,73 @@
+#!/bin/bash
+
+set -e
+
+printf "\n Creating card in test Sandbox \n"
+printf "\n ------------------------- \n"
+
+curl --location 'https://sandbox.api.caas.reap.global/cards' \
+--header 'Accept-Version: v1.0' \
+--header 'accept: application/json' \
+--header 'content-type: application/json' \
+--header 'x-reap-api-key: ' \
+--data-raw '{
+    "cardType": "Virtual",
+    "spendLimit": 0,
+    "customerType": "Business",
+    "kyc": {
+        "fullName": "Test User",
+        "entityType": "Person",
+        "businessName": "Test Company",
+        "businessRegistrationNumber": "12345",
+        "cardholder": {
+            "firstName": "test",
+            "lastName": "User",
+            "dob": "1984-08-08",
+            "residentialAddress": {
+                "line1": "string",
+                "line2": "string",
+                "line3": "string",
+                "line4": "string",
+                "line5": "string",
+                "country": "HKG",
+                "postalCode": "string",
+                "city": "string"
+            },
+            "idDocumentType": "Passport",
+            "idDocumentNumber": "string",
+            "signature": "string",
+            "expiresAt": "2025-10-31T13:13:08.177Z"
+        },
+        "businessOperationAddress": {
+            "line1": "string",
+            "line2": "string",
+            "line3": "string",
+            "line4": "string",
+            "line5": "string",
+            "country": "HKG",
+            "postalCode": "string",
+            "city": "string"
+        },
+        "registeredAddress": {
+            "line1": "string",
+            "line2": "string",
+            "line3": "string",
+            "line4": "string",
+            "line5": "string",
+            "country": "HKG",
+            "postalCode": "string",
+            "city": "string"
+        }
+    },
+    "expiryDate": "2029-08-08",
+    "preferredCardName": "Test User",
+    "meta": {
+        "otpPhoneNumber": {
+            "dialCode": 1,
+            "phoneNumber": "1234567890"
+        },
+        "id": "string",
+        "email": "testuser@example.com"
+    },
+    "cardDesign": "1446b2b0-9ad3-4589-84e6-e74ab14e2cce"
+}'
