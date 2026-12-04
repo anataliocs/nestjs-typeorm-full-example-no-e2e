@@ -60,10 +60,9 @@ Use Conventional Commits to keep history readable and enable tooling:
 
 ## Testing
 - Unit tests: `pnpm test`
-- E2E tests: `pnpm test:e2e`
 - Coverage: `pnpm test:cov`
 
-Add tests alongside your changes. For NestJS controllers/services, prefer fast unit tests with mocks. Use e2e tests only for flows that require the full app.
+Add tests alongside your changes. For NestJS controllers/services, prefer fast unit tests with mocks.
 
 ## Linting & Formatting
 - ESLint: `pnpm lint`
@@ -76,7 +75,7 @@ Add tests alongside your changes. For NestJS controllers/services, prefer fast u
 - `pnpm start:prod` → run compiled app
 - `pnpm build` → compile with SWC and type-check
 - `pnpm lint` → run ESLint with autofix
-- `pnpm test` / `pnpm test:e2e` / `pnpm test:cov` → run tests
+- `pnpm test` / `pnpm test:cov` → run tests
 - `pnpm test:ci` → build + lint + jest in CI
 - `pnpm db` → run local PostgreSQL via Endor CLI
 

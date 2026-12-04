@@ -173,7 +173,6 @@ Endpoints and ultra light-weight clients for consuming data.
 - [Swagger](https://swagger.io/)
 - [Typescript](https://www.typescriptlang.org/)
 - [Endor CLI](https://docs.endor.dev/cli/)
-- [Foundry Anvil Testcontainers](https://www.npmjs.com/package/@hellaweb3/foundryanvil-testcontainers-nodejs)
 
 **The SDKs used in this example:**
 
@@ -368,8 +367,6 @@ nest n project-name -p pnpm -l TS --strict
 # unit tests
 $ pnpm run test
 
-# e2e tests
-$ pnpm run test:e2e
 
 # test coverage
 $ pnpm run test:cov

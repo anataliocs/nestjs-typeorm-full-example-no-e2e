@@ -88,7 +88,6 @@ These rules apply to all new and existing code in this repository. They codify T
 ## Testing
 - Unit-test services and pure functions. Mock external SDKs at the adapter boundary.
 - For RxJS, test streams deterministically with marbles or by asserting sequences over time.
-- Provide e2e tests for major routes/resolvers. Avoid hitting real external services in CI.
 
 ## Performance & Reliability
 - Cache hot lookups with explicit TTL where useful; invalidate carefully.

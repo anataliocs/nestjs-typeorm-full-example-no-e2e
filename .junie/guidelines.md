@@ -109,7 +109,6 @@ getBlock$<TTag extends ethers.BlockTag>(blockHashOrBlockTag: TTag): Observable<B
 
 - Unit test services with deterministic inputs; use test doubles for SDK/DB.
 - For reactive code, test Observables with marble tests or explicit assertions via `firstValueFrom`.
-- E2E tests for controllers/resolvers/gateways covering validation, auth, and error mapping.
 
 ## Security
 
