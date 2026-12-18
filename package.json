@@ -14,6 +14,9 @@
     "start:dev": "nest start -b swc --watch",
     "start:debug": "nest start -b swc --debug --watch",
     "start:prod": "node dist/main",
+    "start:local": "node local/start-local.mjs",
+    "test:local": "node local/start-local.mjs --smoke",
+    "graphql:generate": "node local/start-local.mjs --exit-when-ready",
     "typecheck": "tsc --noEmit -p tsconfig.json",
     "lint": "eslint \"{src,apps,libs}/**/*.ts\" --fix",
     "test": "jest --colors --injectGlobals",
@@ -38,7 +41,8 @@
     "@nestjs/swagger": "^11.2.3",
     "@nestjs/typeorm": "^11.0.0",
     "@nestjs/websockets": "^11.1.9",
-    "@peaq-network/sdk": "^0.9.2",
+    "@peaq-network/sdk": "0.7.2",
+    "@peaq-network/types": "0.7.1",
     "@solana-program/compute-budget": "^0.11.0",
     "@solana-program/memo": "^0.10.0",
     "@solana-program/system": "^0.10.0",
@@ -64,11 +68,14 @@
     "ws": "^8.18.3"
   },
   "devDependencies": {
+    "@electric-sql/pglite": "0.5.14",
+    "@electric-sql/pglite-socket": "0.2.17",
     "@eslint/eslintrc": "^3.2.0",
     "@eslint/js": "^9.19.0",
     "@nestjs/cli": "^11.0.14",
     "@nestjs/schematics": "^11.0.9",
     "@nestjs/testing": "^11.1.9",
+    "@polkadot/types-support": "12.4.2",
     "@types/express": "^5.0.6",
     "@types/jest": "^30.0.0",
     "@types/node": "^22.19.2",
@@ -110,5 +117,5 @@
       ".*\\.dto\\.ts"
     ]
   },
-  "packageManager": "pnpm@10.26.1+sha512.664074abc367d2c9324fdc18037097ce0a8f126034160f709928e9e9f95d98714347044e5c3164d65bd5da6c59c6be362b107546292a8eecb7999196e5ce58fa"
+  "packageManager": "pnpm@10.34.5+sha512.a4ee05f2f73658255bd6a89859c065a45c28a57daefae2c893a168ee2b73168c37b91e83e57ea67654ad03f03031746430e8bce38e362e042605fb8abc80192e"
 }
